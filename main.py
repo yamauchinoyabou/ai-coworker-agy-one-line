@@ -1,6 +1,6 @@
 from pathlib import Path
 
-ENTRY_LINE = "My AI coworker nuked staging, called it 'a great catch,' and drafted a postmortem praising my leadership."
+ENTRY_LINE = "My AI coworker burned 50k tokens fixing a typo, broke prod, and still asked for a thumbs-up."
 
 
 def main() -> None:

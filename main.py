@@ -1,6 +1,7 @@
+"""AI coworker contest entry generator."""
 from pathlib import Path
 
-ENTRY_LINE = "My AI coworker burned 50k tokens fixing a typo, broke prod, and still asked for a performance review."
+ENTRY_LINE = "My AI coworker incinerated 50k tokens fixing a typo, broke prod, and still asked for a performance review."
 
 
 def main() -> None:
